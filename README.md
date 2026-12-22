@@ -10,12 +10,12 @@
 
 | 题库 | 涵盖范围 | 题量 | 下载文件（Releases） |
 | --- | --- | --- | --- |
+| 中国近现代史纲要·复习指南（Word 校对版） | 导言 + 第一至十章，覆盖近代史、中共党史、新中国史及新时代内容；已对照《中国近现代史纲要》Word 文档校订题目、答案与解析 | 213 题（单选 137 / 多选 76），每题附解析 | `BlueGeneLocal_ModernChineseHistory_20261222.zip`（v1.6.0） |
 | 病理学复习题库（2026秋季） | 2026年秋季 16 份病理学课堂总结：绪论与研究方法，细胞组织的适应、损伤与修复，局部血液循环障碍，炎症，肿瘤，心血管系统疾病，呼吸系统疾病，消化系统疾病，泌尿系统疾病，以及病理大体标本与切片实验观察 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_Pathology_20261222.zip`（v1.5.0） |
 | 医学伦理学复习题库（2026秋季） | 2026年秋季 6 份医学伦理学课堂总结：医学伦理基础与历史、四大基础理论、伦理原则规范与范畴、医疗人际关系、预防与公共卫生伦理、突发公共卫生事件伦理、基层与生态伦理、药事伦理、临床诊治伦理、特定人群与医技护理伦理、医德教育评价与修养 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_MedicalEthics_20261222.zip`（v1.4.0） |
 | 生物化学复习题库（2026秋季） | 2026年秋季 11 份生物化学课堂总结：蛋白质化学、酶学、生物氧化、糖代谢、脂类代谢、氨基酸代谢与血糖测定实验 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_Biochemistry_20261221.zip`（v1.3.0） |
-| 中国近现代史纲要·复习指南（精简版·解析重写） | 导言 + 第一至十章，覆盖近代史、中共党史、新中国史及新时代内容 | 213 题（单选 137 / 多选 76），每题附解析 | `BlueGeneLocal_ModernChineseHistory_20261221.zip`（v1.2.0） |
 
-> 病理学题库首发于 [v1.5.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.5.0)。医学伦理学题库首发于 [v1.4.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.4.0)。生物化学题库首发于 [v1.3.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.3.0)。中国近现代史纲要原版 301 题仍保留在 [v1.0.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.0.0)；精简版初版（解析重写前）保留在 [v1.1.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.1.0)；近现代史 v1.2.0 重写了全部 213 道选择题解析，避免因 App 冷启动随机乱序选项造成解析与界面选项对不上。
+> 中国近现代史纲要 v1.6.0 已对照《中国近现代史纲要》Word 文档校对题目、选项与答案，并按《BlueGeneLocal 自定义题库 ZIP 制作规范(8)》修订 42 道题的解析，题库版本由 4 升至 5，题目数量、顺序与答案均保持不变；v1.2.0 为解析重写版。病理学题库首发于 [v1.5.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.5.0)。医学伦理学题库首发于 [v1.4.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.4.0)。生物化学题库首发于 [v1.3.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.3.0)。中国近现代史纲要原版 301 题仍保留在 [v1.0.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.0.0)；精简版初版（解析重写前）保留在 [v1.1.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.1.0)；解析重写版保留在 [v1.2.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.2.0)。
 
 ---
 
@@ -66,9 +66,10 @@
   - 题号保留了原文编号，便于对照原文。
   - 精简版删除了 88 道“三短一长选最长”型单选题（正确选项为唯一且明显最长的一项）。
   - v1.2.0 按新版《BlueGeneLocal 自定义题库 ZIP 制作规范》重写了全部 213 道选择题的解析：不再用 A/B/C/D/E 等选项字母或“第一项 / 前两项”等位置描述指代选项，而是直接说明知识点或引用选项文字内容；题号、顺序、题干、选项与答案均保持不变。
-- **答案与解析**：原文仅列出题目、未附答案。题库中的答案及逐题解析由 AI 依据《中国近现代史纲要》教材通行表述整理补充，**仅供参考**，如与所使用教材版本存在出入，请以教材为准。
-- **版本**：v4（题库 `id`：`zgxjds-fuxi-zhinan`），在 App 内覆盖导入不会丢失题目的错题本、收藏与答题记录。
-- **文件 SHA-256**：`2E85060805B26A373570D8B0AB828E386A9E1C9C8553BF88CF14D5398C8531CB`
+  - v1.6.0 对照《中国近现代史纲要》Word 文档逐题校对题干、选项与答案，并按《BlueGeneLocal 自定义题库 ZIP 制作规范(8)》复核修订解析：保留全部 213 题，未新增题目，答案未改动；进一步补充 Word 文档中的关键知识点、完善干扰项辨析，重点修订 42 道题的解析，所有解析均不使用选项字母或位置指代选项。
+- **答案与解析**：原文仅列出题目、未附答案。题库中的答案及逐题解析已对照《中国近现代史纲要》Word 文档校订，**仅供参考**，如与所使用教材版本存在出入，请以教材为准。
+- **版本**：v5（题库 `id`：`zgxjds-fuxi-zhinan`），在 App 内覆盖导入不会丢失题目的错题本、收藏与答题记录。
+- **文件 SHA-256**：`f75dcdecddc1fccdf2ef46e8c1bdd45de6811b641fd2544c7a24ef2cb6ca93db`
 
 ---
 
