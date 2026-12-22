@@ -10,11 +10,12 @@
 
 | 题库 | 涵盖范围 | 题量 | 下载文件（Releases） |
 | --- | --- | --- | --- |
+| 病理学复习题库（2026秋季） | 2026年秋季 16 份病理学课堂总结：绪论与研究方法，细胞组织的适应、损伤与修复，局部血液循环障碍，炎症，肿瘤，心血管系统疾病，呼吸系统疾病，消化系统疾病，泌尿系统疾病，以及病理大体标本与切片实验观察 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_Pathology_20261222.zip`（v1.5.0） |
 | 医学伦理学复习题库（2026秋季） | 2026年秋季 6 份医学伦理学课堂总结：医学伦理基础与历史、四大基础理论、伦理原则规范与范畴、医疗人际关系、预防与公共卫生伦理、突发公共卫生事件伦理、基层与生态伦理、药事伦理、临床诊治伦理、特定人群与医技护理伦理、医德教育评价与修养 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_MedicalEthics_20261222.zip`（v1.4.0） |
 | 生物化学复习题库（2026秋季） | 2026年秋季 11 份生物化学课堂总结：蛋白质化学、酶学、生物氧化、糖代谢、脂类代谢、氨基酸代谢与血糖测定实验 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_Biochemistry_20261221.zip`（v1.3.0） |
 | 中国近现代史纲要·复习指南（精简版·解析重写） | 导言 + 第一至十章，覆盖近代史、中共党史、新中国史及新时代内容 | 213 题（单选 137 / 多选 76），每题附解析 | `BlueGeneLocal_ModernChineseHistory_20261221.zip`（v1.2.0） |
 
-> 医学伦理学题库首发于 [v1.4.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.4.0)。生物化学题库首发于 [v1.3.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.3.0)。中国近现代史纲要原版 301 题仍保留在 [v1.0.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.0.0)；精简版初版（解析重写前）保留在 [v1.1.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.1.0)；近现代史 v1.2.0 重写了全部 213 道选择题解析，避免因 App 冷启动随机乱序选项造成解析与界面选项对不上。
+> 病理学题库首发于 [v1.5.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.5.0)。医学伦理学题库首发于 [v1.4.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.4.0)。生物化学题库首发于 [v1.3.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.3.0)。中国近现代史纲要原版 301 题仍保留在 [v1.0.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.0.0)；精简版初版（解析重写前）保留在 [v1.1.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.1.0)；近现代史 v1.2.0 重写了全部 213 道选择题解析，避免因 App 冷启动随机乱序选项造成解析与界面选项对不上。
 
 ---
 
@@ -31,6 +32,14 @@
 ## 题库说明
 
 所有题库均遵循《BlueGeneLocal 自定义题库 ZIP 制作规范》：ZIP 根目录直接包含 `manifest.json` 与 `questions.json` 两个 UTF-8 文件，仅收录纯文字单选题（`SINGLE`）与多选题（`MULTIPLE`），不含公式、图片、填空题、判断题与主观题。
+
+### 病理学复习题库（2026秋季）
+
+- **来源**：根据本学期 16 份病理学课堂总结整理制作，覆盖绪论与病理学研究方法、细胞组织的适应与损伤（萎缩、化生、肥大、增生、变性、坏死、坏疽、凋亡）、损伤修复（再生、肉芽组织、瘢痕与创伤愈合）、局部血液循环障碍（充血、淤血、血栓形成、栓塞、梗死、出血）、炎症（变质、渗出、增生及各类渗出性炎、肉芽肿性炎）、肿瘤（分化与异型性、良恶性鉴别、扩散转移、副肿瘤综合征、癌与肉瘤）、心血管系统疾病（动脉粥样硬化、高血压病、风湿病）、呼吸系统疾病（大叶性肺炎、小叶性肺炎、慢性支气管炎、支气管扩张、肺气肿、慢性肺源性心脏病）、消化系统疾病（胃炎、消化性溃疡、病毒性肝炎、肝硬化）、泌尿系统疾病（急性弥漫性增生性肾小球肾炎、新月体性肾小球肾炎、膜性肾病、慢性肾小球肾炎、肾盂肾炎）以及实验课大体标本与病理切片观察要点。
+- **题量**：共 350 题，其中单选题 300 道、多选题 50 道，每题均附解析。
+- **解析规范**：按《BlueGeneLocal 自定义题库 ZIP 制作规范》编写，解析中不使用 A/B/C/D/E 等选项字母或“第一项 / 前两项”等位置描述指代选项，全部为纯文字。
+- **版本**：题库 `id` 为 `pathology-review-2026`，版本号 1。
+- **文件 SHA-256**：`c05b98c245a307393cb6e9a7e4cd2bb04a70d5ac7e62a78ed7e77f3989961668`
 
 ### 医学伦理学复习题库（2026秋季）
 
