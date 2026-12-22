@@ -10,12 +10,13 @@
 
 | 题库 | 涵盖范围 | 题量 | 下载文件（Releases） |
 | --- | --- | --- | --- |
+| 内经选读复习题库（2026秋季） | 2026年秋季 29 份《内经选读》课堂总结：阴阳五行、阴阳应象、藏象、气血津液、营卫生会、经脉别论、决气、本神、百病始生、生气通天论、病机十九条、调经论、举痛论、玉机真脏论、热论、评热病论、咳论、痹论、痿论、汤液醪醴论等 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_NeijingXuandu_20261222.zip`（v1.7.0） |
 | 中国近现代史纲要·复习指南（Word 校对版） | 导言 + 第一至十章，覆盖近代史、中共党史、新中国史及新时代内容；已对照《中国近现代史纲要》Word 文档校订题目、答案与解析 | 213 题（单选 137 / 多选 76），每题附解析 | `BlueGeneLocal_ModernChineseHistory_20261222.zip`（v1.6.0） |
 | 病理学复习题库（2026秋季） | 2026年秋季 16 份病理学课堂总结：绪论与研究方法，细胞组织的适应、损伤与修复，局部血液循环障碍，炎症，肿瘤，心血管系统疾病，呼吸系统疾病，消化系统疾病，泌尿系统疾病，以及病理大体标本与切片实验观察 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_Pathology_20261222.zip`（v1.5.0） |
 | 医学伦理学复习题库（2026秋季） | 2026年秋季 6 份医学伦理学课堂总结：医学伦理基础与历史、四大基础理论、伦理原则规范与范畴、医疗人际关系、预防与公共卫生伦理、突发公共卫生事件伦理、基层与生态伦理、药事伦理、临床诊治伦理、特定人群与医技护理伦理、医德教育评价与修养 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_MedicalEthics_20261222.zip`（v1.4.0） |
 | 生物化学复习题库（2026秋季） | 2026年秋季 11 份生物化学课堂总结：蛋白质化学、酶学、生物氧化、糖代谢、脂类代谢、氨基酸代谢与血糖测定实验 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_Biochemistry_20261221.zip`（v1.3.0） |
 
-> 中国近现代史纲要 v1.6.0 已对照《中国近现代史纲要》Word 文档校对题目、选项与答案，并按《BlueGeneLocal 自定义题库 ZIP 制作规范(8)》修订 42 道题的解析，题库版本由 4 升至 5，题目数量、顺序与答案均保持不变；v1.2.0 为解析重写版。病理学题库首发于 [v1.5.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.5.0)。医学伦理学题库首发于 [v1.4.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.4.0)。生物化学题库首发于 [v1.3.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.3.0)。中国近现代史纲要原版 301 题仍保留在 [v1.0.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.0.0)；精简版初版（解析重写前）保留在 [v1.1.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.1.0)；解析重写版保留在 [v1.2.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.2.0)。
+> 内经选读题库首发于 [v1.7.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.7.0)。中国近现代史纲要 v1.6.0 已对照《中国近现代史纲要》Word 文档校对题目、选项与答案，并按《BlueGeneLocal 自定义题库 ZIP 制作规范(8)》修订 42 道题的解析，题库版本由 4 升至 5，题目数量、顺序与答案均保持不变；v1.2.0 为解析重写版。病理学题库首发于 [v1.5.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.5.0)。医学伦理学题库首发于 [v1.4.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.4.0)。生物化学题库首发于 [v1.3.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.3.0)。中国近现代史纲要原版 301 题仍保留在 [v1.0.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.0.0)；精简版初版（解析重写前）保留在 [v1.1.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.1.0)；解析重写版保留在 [v1.2.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.2.0)。
 
 ---
 
@@ -31,7 +32,15 @@
 
 ## 题库说明
 
-所有题库均遵循《BlueGeneLocal 自定义题库 ZIP 制作规范》：ZIP 根目录直接包含 `manifest.json` 与 `questions.json` 两个 UTF-8 文件，仅收录纯文字单选题（`SINGLE`）与多选题（`MULTIPLE`），不含公式、图片、填空题、判断题与主观题。
+所有题库均遵循《BlueGeneLocal 自定义题库 ZIP 制作规范(8)》：ZIP 根目录直接包含 `manifest.json` 与 `questions.json` 两个 UTF-8 无 BOM 文件，仅收录纯文字单选题（`SINGLE`）与多选题（`MULTIPLE`），不含公式、图片、填空题、判断题与主观题。
+
+### 内经选读复习题库（2026秋季）
+
+- **来源**：根据本学期 29 份《内经选读》课堂总结整理制作，覆盖阴阳五行、阴阳应象大论、藏象、气血津液、营卫生会、经脉别论、决气、本神、百病始生、生气通天论、病机十九条、调经论、举痛论、玉机真脏论、热论、评热病论、咳论、痹论、痿论、汤液醪醴论等课堂重点与期末考点。
+- **题量**：共 350 题，其中单选题 300 道、多选题 50 道，每题均附解析。
+- **解析规范**：按《BlueGeneLocal 自定义题库 ZIP 制作规范(8)》编写，解析中不使用 A/B/C/D/E 等选项字母或“第一项 / 前两项”等位置描述指代选项，全部为纯文字。
+- **版本**：题库 `id` 为 `neijing-xuandu-2026`，版本号 1；选项顺序在本题库中已打乱分布，避免正确答案集中于固定位置。
+- **文件 SHA-256**：`fe3c4cc02d451ec527eb7eaba9d2bc1a6493fd9d12c95820149b9216b7db2851`
 
 ### 病理学复习题库（2026秋季）
 
@@ -85,7 +94,7 @@
 
 ## 版权与免责声明
 
-- 本仓库中的题库题目整理自公开网络文章，**题目版权归原作者所有**，仅供个人学习与复习使用，请勿用于任何商业用途。
+- 本仓库中的题库题目整理自公开网络文章及用户提供的课堂总结，**题目版权归原作者所有**，仅供个人学习与复习使用，请勿用于任何商业用途。
 - 答案和解析为整理补充内容，不保证绝对准确，不作为考试命题依据。
 - 如原作者认为内容侵犯了您的权益，请通过 Issue 联系，我们会及时处理或删除。
 
