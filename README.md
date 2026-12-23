@@ -10,6 +10,7 @@
 
 | 题库 | 涵盖范围 | 题量 | 下载文件（Releases） |
 | --- | --- | --- | --- |
+| 伤寒论导论：张仲景与《伤寒杂病论》 | 根据《伤寒论》课程课件《〈伤寒杂病论〉的作者——张仲景》整理，覆盖张仲景生平与师承、籍贯与方言、“长沙太守”争议、“医圣”称谓演变、著作流传与整理、医学地位、辨证施治思想及面对争议作者的三种读法等 | 50 题（单选 45 / 多选 5），每题附解析 | `BlueGeneLocal_ShanghanLun_ZhangZhongjing_20261223.zip`（v1.12.0） |
 | 中医儿科学·第一章 中医儿科学基础（一） | 根据蓝基因免费题库 364 张截图整理，覆盖小儿年龄分期与生长发育、体格指标（体重、身长、头围、胸围、囟门、牙齿）、呼吸脉搏血压、动作语言感知发育、变蒸学说、小儿生理病理特点、五脏有余不足、病因病机、历代儿科名家名著、脏腑辨证、指纹诊法及外治法等第一章核心内容 | 364 题（单选 325 / 多选 39），每题附解析 | `BlueGeneLocal_PediatricsCh1Part1_20261223.zip`（v1.11.0） |
 | 医学伦理学学习通题库 | 根据学习通题库截图整理，覆盖医学伦理基础与历史、道义论/后果论/美德论/生命论、伦理原则规范与范畴、医疗人际关系、预防与公共卫生伦理、临床诊治与特定人群伦理、辅助生殖与器官移植、临终关怀与安乐死、基因与克隆技术、医学科研伦理、医德教育评价与修养等 | 296 题（单选 234 / 多选 62；含 56 道判断题转化的两项单选题），每题附解析 | `BlueGeneLocal_MedicalEthics_Xuexitong_20261222.zip`（v1.10.0） |
 | 方剂学复习题库（2026秋季） | 2026年秋季 25 份《方剂学》课堂总结：方剂学发展简史、治法八法、剂型与配伍、君臣佐使，以及解表剂、和解剂、清热剂、温里剂、补益剂、理气剂、降气剂、理血剂、治风剂、治燥剂、祛湿剂等课堂重点方剂与易混方鉴别 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_Formulary_20261222.zip`（v1.9.0） |
@@ -20,7 +21,7 @@
 | 医学伦理学复习题库（2026秋季） | 2026年秋季 6 份医学伦理学课堂总结：医学伦理基础与历史、四大基础理论、伦理原则规范与范畴、医疗人际关系、预防与公共卫生伦理、突发公共卫生事件伦理、基层与生态伦理、药事伦理、临床诊治伦理、特定人群与医技护理伦理、医德教育评价与修养 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_MedicalEthics_20261222.zip`（v1.4.0） |
 | 生物化学复习题库（2026秋季） | 2026年秋季 11 份生物化学课堂总结：蛋白质化学、酶学、生物氧化、糖代谢、脂类代谢、氨基酸代谢与血糖测定实验 | 350 题（单选 300 / 多选 50），每题附解析 | `BlueGeneLocal_Biochemistry_20261221.zip`（v1.3.0） |
 
-> 中医儿科学第一章（一）题库首发于 [v1.11.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.11.0)。医学伦理学学习通题库首发于 [v1.10.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.10.0)。方剂学题库首发于 [v1.9.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.9.0)。医学免疫学题库首发于 [v1.8.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.8.0)。内经选读题库首发于 [v1.7.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.7.0)。中国近现代史纲要 v1.6.0 已对照《中国近现代史纲要》Word 文档校对题目、选项与答案，并按《BlueGeneLocal 自定义题库 ZIP 制作规范(8)》修订 42 道题的解析，题库版本由 4 升至 5，题目数量、顺序与答案均保持不变；v1.2.0 为解析重写版。病理学题库首发于 [v1.5.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.5.0)。医学伦理学题库首发于 [v1.4.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.4.0)。生物化学题库首发于 [v1.3.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.3.0)。中国近现代史纲要原版 301 题仍保留在 [v1.0.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.0.0)；精简版初版（解析重写前）保留在 [v1.1.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.1.0)；解析重写版保留在 [v1.2.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.2.0)。
+> 伤寒论导论·张仲景与《伤寒杂病论》题库首发于 [v1.12.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.12.0)。中医儿科学第一章（一）题库首发于 [v1.11.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.11.0)。医学伦理学学习通题库首发于 [v1.10.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.10.0)。方剂学题库首发于 [v1.9.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.9.0)。医学免疫学题库首发于 [v1.8.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.8.0)。内经选读题库首发于 [v1.7.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.7.0)。中国近现代史纲要 v1.6.0 已对照《中国近现代史纲要》Word 文档校对题目、选项与答案，并按《BlueGeneLocal 自定义题库 ZIP 制作规范(8)》修订 42 道题的解析，题库版本由 4 升至 5，题目数量、顺序与答案均保持不变；v1.2.0 为解析重写版。病理学题库首发于 [v1.5.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.5.0)。医学伦理学题库首发于 [v1.4.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.4.0)。生物化学题库首发于 [v1.3.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.3.0)。中国近现代史纲要原版 301 题仍保留在 [v1.0.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.0.0)；精简版初版（解析重写前）保留在 [v1.1.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.1.0)；解析重写版保留在 [v1.2.0](https://github.com/yjdxl/BlueGeneLocal-QuestionBanks/releases/tag/v1.2.0)。
 
 ---
 
@@ -36,7 +37,15 @@
 
 ## 题库说明
 
-所有题库均遵循《BlueGeneLocal 自定义题库 ZIP 制作规范》（不同时期题库分别按规范(8)或规范(9)制作）：ZIP 根目录直接包含 `manifest.json` 与 `questions.json` 两个 UTF-8 无 BOM 文件，仅收录纯文字单选题（`SINGLE`）与多选题（`MULTIPLE`），不含公式、图片、填空题、判断题与主观题。
+所有题库均遵循《BlueGeneLocal 自定义题库 ZIP 制作规范》（不同时期题库按当时版本的制作规范制作）：ZIP 根目录直接包含 `manifest.json` 与 `questions.json` 两个 UTF-8 无 BOM 文件，仅收录纯文字单选题（`SINGLE`）与多选题（`MULTIPLE`），不含公式、图片、填空题、判断题与主观题。
+
+### 伤寒论导论：张仲景与《伤寒杂病论》
+
+- **来源**：根据《伤寒论》课程课件《〈伤寒杂病论〉的作者——张仲景》整理制作，共 50 题；覆盖张仲景生平与师承、籍贯与方言、“长沙太守”争议、“医圣”称谓演变、著作流传与整理、医学地位、辨证施治思想及面对争议作者的三种读法。
+- **题量**：共 50 题，其中单选题 45 道、多选题 5 道，每题均附解析。
+- **解析规范**：按《BlueGeneLocal 自定义题库 ZIP 制作规范》编写解析，全部为纯文字，不使用选项字母或位置描述指代选项，直接写明知识点与判断依据；已实测可正常导入本地 PWA 并显示解析。
+- **版本**：题库 `id` 为 `shanghanlun-zhangzhongjing-ppt01`，版本号 1；可与其他题库同时导入并存。
+- **文件 SHA-256**：`8875ba941af715bbb37f9e0a1694a1d9670b9f19aed59431086b0df329d73460`
 
 ### 中医儿科学·第一章 中医儿科学基础（一）
 
